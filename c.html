@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>طلب الأكل</title>
+	<style>
+		body {
+			font-family: Arial, sans-serif;
+			margin: 50px;
+			background-color: #f9f9f9;
+		}
+
+		h1 {
+			color: #333;
+		}
+
+		form {
+			background: #fff;
+			padding: 20px;
+			border-radius: 8px;
+			box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+			width: 300px;
+			margin: auto;
+		}
+
+		label {
+			display: block;
+			margin-top: 10px;
+		}
+
+		input,
+		select {
+			width: 100%;
+			padding: 8px;
+			margin-top: 5px;
+		}
+
+		button {
+			margin-top: 20px;
+			width: 100%;
+			padding: 10px;
+			background-color: #333;
+			color: white;
+			border: none;
+			cursor: pointer;
+		}
+
+		button:hover {
+			background-color: #555;
+		}
+	</style>
+</head>
+
+<body>
+	<h1>طلب وجبة</h1>
+	<form>
+		<label for="dish">اختر نوع الأكلة:</label>
+		<select id="dish" name="dish">
+			<option value="مقلوبة دجاج">مقلوبة دجاج</option>
+			<option value="مجدرة">مجدرة</option>
+			<option value="شاورما">شاورما</option>
+		</select>
+
+		<label for="chicken">اختر نوع الدجاج:</label>
+		<select id="chicken" name="chicken">
+			<option value="صدر دجاج">صدر دجاج</option>
+			<option value="فخذ دجاج">فخذ دجاج</option>
+		</select>
+
+		<label for="vegetables">حدد كمية الخضار (غرام):</label>
+		<input type="text" id="vegetables" name="vegetables" placeholder="مثلاً 200 غرام">
+
+		<button type="submit">طلب الآن</button>
+	</form>
+</body>
+
+</html>
